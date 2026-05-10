@@ -1,9 +1,10 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
+import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'SportsDash',
-  description: 'Live multi-league sports score dashboard',
+  title: 'ScoreLive — Live Sports Scores',
+  description: 'Live multi-league sports score dashboard — football, baseball, basketball',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
